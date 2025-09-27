@@ -1,0 +1,26 @@
+#define a int
+#define aa cout
+#define aaa <<
+#define aaaa "Hello, World!"
+#define aaaaa {
+#define aaaaaa using
+#define aaaaaaa namespace
+#define aaaaaaaa main()
+#define aaaaaaaaa <iostream>
+#define aaaaaaaaaa ;
+#define aaaaaaaaaaa std
+#define A str
+#define AA c
+#define AAA =
+#define AAAA 1
+#define AAAAA }
+#define AAAAAA 2
+#define AAAAAAA +
+#define b (
+#define bb >
+#define bbb )
+#define bbbb 0
+#define B for
+#define BB <
+#define BBB 10
+#define BBBB c++
